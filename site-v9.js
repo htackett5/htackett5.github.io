@@ -15,10 +15,10 @@ const b=document.querySelector('.mobile-menu'),n=document.querySelector('#main-n
     ['music.html','metal-earth.html','rotc.html'].includes(here) ? 'Beyond Engineering' :
     here === 'about.html' ? 'About' : '';
   const navItems = [
-    ['Home',prefix+'index.html'],
+    ['Home','/'],
     ['Projects',prefix+'projects.html'],
     ['Experience',prefix+'experience.html'],
-    ['Beyond Engineering',prefix+'index.html#beyond-engineering'],
+    ['Beyond Engineering','/#beyond-engineering'],
     ['About',prefix+'about.html']
   ];
   nav.replaceChildren(...navItems.map(([label,href])=>{
