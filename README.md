@@ -1,3 +1,3 @@
-# Helen Tackett Portfolio V10 — refined multipage site
+# Helen Tackett Portfolio
 
-Added multi pages
+Professional portfolio website for engineering. 
